@@ -328,7 +328,7 @@ Return ONLY valid JSON, no markdown formatting.
         contents.append(prompt)
 
         response = ai_client.models.generate_content(
-            model='gemini-2.5-flash',
+            model='gemini-3.8-flash',
             contents=contents,
             config=genai_types.GenerateContentConfig(response_mime_type="application/json")
         )
@@ -357,7 +357,7 @@ Return a JSON object with these exact keys:
 Return ONLY valid JSON, no markdown formatting.
 """
         response = ai_client.models.generate_content(
-            model='gemini-2.5-flash',
+            model='gemini-3.8-flash',
             contents=prompt,
             config=genai_types.GenerateContentConfig(response_mime_type="application/json")
         )
