@@ -276,7 +276,7 @@ def generate_nano_banana_image(message):
     wait_msg = bot.reply_to(message, "🎨 Дар ҳоли кашидани тасвир бо муҳаррики Nano Banana...")
     try:
         result = client.models.generate_content(
-            model='gemini-2.5-flash-image',
+            model='gemini-3.5-flash-image',
             contents=message.text,
             config=types.GenerateContentConfig(
                 response_modalities=["IMAGE"]
