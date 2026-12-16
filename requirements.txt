@@ -1,6 +1,4 @@
 pyTelegramBotAPI
 google-genai
-flask
-pillow
 requests
-gunicorn
+gradio_client
